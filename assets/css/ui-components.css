@@ -1,0 +1,84 @@
+/**
+ * UI Components - Minecraft Theme
+ * Breadcrumbs, pagination, forms, and other UI elements
+ */
+
+/* Remove unwanted margins from WooCommerce cart and checkout */
+.woocommerce-cart .cart-collaterals,
+.woocommerce-checkout {
+    margin-top: 0 !important;
+}
+
+/* Breadcrumb Styling */
+.woocommerce-breadcrumb {
+    background: var(--card-bg);
+    padding: 1rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    border: 1px solid var(--border-color);
+}
+
+.woocommerce-breadcrumb a {
+    color: var(--light-purple);
+    text-decoration: none;
+}
+
+.woocommerce-breadcrumb a:hover {
+    color: var(--accent-purple);
+}
+
+/* Pagination */
+.woocommerce nav.woocommerce-pagination {
+    margin-top: 3rem;
+}
+
+.woocommerce nav.woocommerce-pagination ul {
+    justify-content: center;
+}
+
+.woocommerce nav.woocommerce-pagination ul li a,
+.woocommerce nav.woocommerce-pagination ul li span {
+    background: var(--card-bg);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    padding: 0.75rem 1rem;
+    margin: 0 0.25rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.woocommerce nav.woocommerce-pagination ul li a:hover,
+.woocommerce nav.woocommerce-pagination ul li span.current {
+    background: var(--gradient-bg);
+    border-color: var(--primary-purple);
+    transform: translateY(-2px);
+}
+
+/* Enhanced color scheme implementations */
+/* Use input background for search and filter inputs */
+.woocommerce .widget_product_search input[type=search],
+.woocommerce .widget_price_filter input,
+.woocommerce-ordering select {
+    background: var(--input-bg) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Use subtle background for separators and borders */
+.woocommerce .widget ul li,
+.woocommerce .widget_layered_nav ul li {
+    border-bottom: 1px solid var(--border-color) !important;
+}
+
+/* Enhance link styling with accent color */
+.woocommerce a.button.alt,
+.woocommerce .widget_shopping_cart .buttons a {
+    background: var(--accent-purple) !important;
+    color: var(--text-primary) !important;
+}
+
+.woocommerce a.button.alt:hover,
+.woocommerce .widget_shopping_cart .buttons a:hover {
+    background: var(--secondary-purple) !important;
+    transform: translateY(-2px);
+}

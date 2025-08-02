@@ -1,0 +1,1762 @@
+/* Hide payment methods section */
+.wc_payment_methods.payment_methods.methods {
+    display: none !important;
+}
+
+/* Make payment section full width at bottom of checkout-layout */
+.checkout-layout > .woocommerce-checkout-payment {
+    grid-column: 1 / -1;
+    border-radius: 0 0 20px 20px;
+    margin-bottom: 0;
+    margin-top: 2rem;
+}
+/* Minecraft Theme Cart & Checkout Styles */
+
+/* Override WooCommerce default white backgrounds */
+.woocommerce .woocommerce-cart-form,
+.woocommerce .cart-collaterals,
+.woocommerce .cart_totals,
+.woocommerce table.shop_table,
+.woocommerce-page .woocommerce-cart-form,
+.woocommerce-page .cart-collaterals,
+.woocommerce-page .cart_totals,
+.woocommerce-page table.shop_table {
+    background: transparent !important;
+}
+
+/* Fix card elements */
+.card {
+    background: var(--card-bg) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+.card-body {
+    padding: 0 !important;
+    background: transparent !important;
+}
+
+/* Fix WooCommerce default cart totals positioning */
+.woocommerce .cart-collaterals .cart_totals,
+.woocommerce-page .cart-collaterals .cart_totals {
+    float: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+}
+
+.woocommerce .cart-collaterals,
+.woocommerce-page .cart-collaterals {
+    width: 100% !important;
+}
+
+/* ===== CART STYLES ===== */
+
+.minecraft-cart-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: var(--dark-bg);
+    color: var(--text-primary);
+}
+
+/* Hide duplicate cart title from page template */
+.woocommerce .card-title,
+.woocommerce-page .card-title {
+    display: none !important;
+}
+
+/* Hide card wrapper on cart page */
+.woocommerce .card,
+.woocommerce-page .card {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* Empty Cart State */
+.empty-cart-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 4rem 2rem;
+    margin-top: 2rem;
+}
+
+.empty-cart-icon {
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+    opacity: 0.7;
+}
+
+.empty-cart-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.empty-cart-text {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+}
+
+.continue-shopping-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--gradient-bg);
+    color: white;
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px var(--shadow-purple);
+}
+
+.continue-shopping-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px var(--shadow-purple);
+    color: white;
+}
+
+/* Cart Header */
+.cart-header {
+    margin-bottom: 2rem;
+}
+
+.continue-shopping-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+.continue-shopping-link:hover {
+    color: var(--primary-purple);
+}
+
+.cart-title-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.cart-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.cart-summary {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+/* Cart Layout */
+.cart-layout {
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 2rem;
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.cart-items-section {
+    border-right: 1px solid var(--border-color);
+}
+
+.cart-totals-section {
+    padding: 2rem;
+    background: var(--card-bg);
+}
+
+/* Cart Items */
+.cart-item {
+    padding: 1.5rem 2rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+.cart-item-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin-bottom: 0;
+}
+
+.cart-item-image {
+    flex-shrink: 0;
+    width: 160px;
+    height: 160px;
+    border-radius: 9px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+}
+
+.cart-item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cart-item-info {
+    padding: 1.1rem 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 1rem;
+    min-height: 160px; /* Match image height for proper alignment */
+}
+
+.cart-item-details {
+    flex: 1;
+}
+
+.cart-item-name {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-size: 1.6rem;
+    font-weight: 600;
+    line-height: 1.3;
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+.cart-item-name:hover {
+    color: var(--primary-purple);
+}
+
+.cart-item-details p,
+.cart-item-details dl {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin: 0.5rem 0;
+}
+
+.cart-item-price {
+    padding: 1.1rem 0;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary-purple);
+    text-align: right;
+    flex-shrink: 0;
+    align-self: flex-start;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: auto; /* Push quantity controls to bottom of info section */
+    width: fit-content; /* Limit width to content */
+    max-width: 180px; /* Set maximum width */
+}
+
+.qty-btn {
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    background: transparent;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex-shrink: 0; /* Prevent buttons from shrinking */
+}
+
+.qty-btn:hover {
+    border-color: var(--primary-purple);
+    color: var(--primary-purple);
+    background: rgba(162, 89, 255, 0.1);
+}
+
+.quantity {
+    flex-shrink: 0; /* Prevent quantity input container from shrinking */
+}
+
+.quantity input {
+    width: 60px; /* Fixed width for quantity input */
+    text-align: center;
+    background: transparent;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    color: var(--text-primary);
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 0.5rem;
+    margin: 0;
+    pointer-events: none;
+    cursor: default;
+}
+
+/* Loading states for cart updates */
+.cart-item.updating {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.cart-item.updating .qty-btn {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.qty-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* Cart Totals */
+.minecraft-cart-totals {
+    background: var(--card-bg);
+    margin: 2rem;
+}
+
+.cart-totals-header h2 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.cart-totals-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-weight: 500;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.order-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    padding-top: 0;
+    border-top: none;
+    margin-top: 0;
+}
+
+.total-amount {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+/* Fix WooCommerce cart totals table */
+.woocommerce table.shop_table_responsive tr td,
+.woocommerce-page table.shop_table_responsive tr td {
+    background: transparent !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.woocommerce .cart_totals table,
+.woocommerce-page .cart_totals table {
+    background: transparent !important;
+    border: none !important;
+}
+
+.woocommerce .cart_totals th,
+.woocommerce .cart_totals td,
+.woocommerce-page .cart_totals th,
+.woocommerce-page .cart_totals td {
+    background: transparent !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+    padding: 0.75rem 0 !important;
+}
+
+/* Proceed to Checkout Button */
+.wc-proceed-to-checkout {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.wc-proceed-to-checkout .checkout-button {
+    background: linear-gradient(135deg, var(--primary-purple), var(--secondary-purple)) !important;
+    color: #ffffff;
+    border: 0;
+    padding: 19.2px 40px;
+    font-size: 17.6px;
+    font-weight: 700;
+    border-radius: 15px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 12.8px;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 15px rgba(162, 89, 255, 0.5) !important;
+    position: relative;
+    overflow: hidden;
+    justify-content: center;
+    cursor: pointer;
+    width: 100%;
+    margin: 0;
+}
+
+.wc-proceed-to-checkout .checkout-button:hover {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(59, 130, 246, 0.6);
+    color: #ffffff;
+}
+
+.wc-proceed-to-checkout .checkout-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.wc-proceed-to-checkout .checkout-button:hover::before {
+    left: 100%;
+}
+
+/* ===== CHECKOUT STYLES ===== */
+
+.minecraft-checkout-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: var(--dark-bg);
+    color: var(--text-primary);
+}
+
+/* Checkout Header */
+.checkout-header {
+    margin-bottom: 2rem;
+}
+
+.back-to-cart-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+.back-to-cart-link:hover {
+    color: var(--primary-purple);
+}
+
+.checkout-title-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.checkout-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.checkout-summary {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+/* Checkout Layout */
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 2rem;
+}
+
+.checkout-fields-section {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 2rem;
+}
+
+.checkout-review-section {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 2rem;
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Form Fields */
+.woocommerce-billing-fields {
+    margin-bottom: 0;
+}
+
+.woocommerce-shipping-fields,
+.additional-fields {
+    margin-bottom: 2rem;
+}
+
+.form-row {
+    margin-bottom: 1rem;
+}
+
+.form-row label {
+    color: var(--text-primary);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.form-row input[type="text"],
+.form-row input[type="email"],
+.form-row input[type="tel"],
+.form-row select,
+.form-row textarea {
+    width: 100%;
+    padding: 0.75rem;
+    background: var(--input-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: #c0c0c0;
+    font-size: 0.9rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-row input[type="text"]:focus,
+.form-row input[type="email"]:focus,
+.form-row input[type="tel"]:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+    outline: none;
+    border-color: var(--primary-purple);
+    box-shadow: 0 0 0 2px rgba(162, 89, 255, 0.1);
+}
+
+/* Shipping Toggle */
+.ship-to-different-div {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: normal;
+    margin-left: 1rem;
+}
+
+.ship-to-different-div input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
+
+/* Order Review */
+.minecraft-order-review {
+    margin-bottom: 1.5rem;
+}
+
+.checkout-cart-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.checkout-cart-item:last-child {
+    border-bottom: none;
+}
+
+.checkout-item-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.checkout-item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.checkout-item-details {
+    flex: 1;
+}
+
+.checkout-item-name {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    line-height: 1.3;
+}
+
+.product-quantity {
+    color: var(--text-secondary);
+    font-weight: normal;
+}
+
+.checkout-item-price {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    flex-shrink: 0;
+}
+
+/* Order Totals */
+.minecraft-order-totals {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.minecraft-order-totals .order-total {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+/* Payment Section */
+.woocommerce-checkout-payment {
+    background: var(--darker-bg);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    margin-top: 1rem;
+}
+
+.wc_payment_methods {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1rem 0;
+}
+
+.wc_payment_method {
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+    background: var(--card-bg);
+}
+
+.wc_payment_method:last-child {
+    margin-bottom: 0;
+}
+
+.wc_payment_method input[type="radio"] {
+    margin-right: 0.5rem;
+}
+
+.wc_payment_method label {
+    color: var(--text-primary);
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* Place Order Button - Styled by unified button styles below */
+
+/* Responsive Design */
+@media (max-width: 1199px) {
+    .cart-layout,
+    .checkout-layout {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .cart-items-section {
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .cart-totals-section {
+        padding: 1.5rem;
+    }
+    
+    .wc-proceed-to-checkout .checkout-button {
+        width: 100%;
+        max-width: none;
+    }
+    .wc-proceed-to-checkout .checkout-button {
+        width: 100%;
+        max-width: none;
+    }
+}
+
+@media (max-width: 992px) {
+    .minecraft-cart-container,
+    .minecraft-checkout-container {
+        padding: 1.5rem;
+    }
+    
+    .wc-proceed-to-checkout {
+        width: 100%;
+    }
+    
+    .wc-proceed-to-checkout .checkout-button {
+        width: 100%;
+        padding: 1rem;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .minecraft-cart-container,
+    .minecraft-checkout-container {
+        padding: 1rem;
+    }
+    
+    .cart-item {
+        padding: 1rem;
+    }
+    
+    .cart-item-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1rem;
+    }
+    
+    .cart-item-image {
+        width: 130px;
+        height: 130px;
+    }
+    
+    .cart-item-info {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .cart-item-details {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .cart-item-price {
+        text-align: center;
+        align-self: center;
+        font-size: 1.8rem;
+        margin-top: 0.5rem;
+        padding: 0;
+    }
+    
+    .quantity-controls {
+        justify-content: center;
+    }
+    
+    .checkout-cart-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 0.75rem;
+    }
+    
+    .cart-title,
+    .checkout-title {
+        font-size: 1.5rem;
+    }
+    
+    .cart-layout {
+        gap: 1rem;
+    }
+    
+    .cart-totals-section {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .minecraft-cart-container,
+    .minecraft-checkout-container {
+        padding: 0.5rem;
+    }
+    
+    .cart-item {
+        padding: 0.75rem;
+    }
+    
+    .cart-item-image {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .qty-btn {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .remove-item-btn {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .quantity input[type="number"] {
+        width: 2rem;
+        font-size: 0.9rem;
+    }
+    
+    .cart-item-name {
+        font-size: 1.6rem;
+    }
+    
+    .cart-item-price {
+        font-size: 1.5rem;
+    }
+    
+    .wc-proceed-to-checkout .checkout-button {
+        padding: 0.75rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Enhanced Checkout Styling - Basket List Style */
+.shop_table_responsive {
+    background: transparent;
+    border: none;
+}
+
+.minecraft-basket-list {
+    max-height: 350px;
+    overflow-y: auto;
+    padding: 16px;
+    background: rgb(13, 13, 13);
+    font-family: Ubuntu, Roboto, 'Segoe UI', Arial, sans-serif;
+    font-weight: 700;
+    margin: 0 0 1.5rem 0;
+    box-sizing: border-box;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.minecraft-basket-item {
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgb(42, 42, 45);
+}
+
+.minecraft-basket-item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.minecraft-basket-content {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.minecraft-basket-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.minecraft-basket-image img {
+    width: 100%;
+    height: 60px;
+    object-fit: cover;
+    vertical-align: middle;
+}
+
+.minecraft-basket-details {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.minecraft-basket-name-section {
+    flex: 1;
+}
+
+.minecraft-basket-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: rgb(255, 215, 0);
+    margin: 0 0 4px;
+    text-shadow: rgba(0, 0, 0, 0.5) 1px 1px 2px;
+}
+
+.minecraft-basket-price-section {
+    text-align: right;
+}
+
+.minecraft-basket-price {
+    font-weight: 700;
+    color: rgb(162, 89, 255);
+    margin: 0 0 4px;
+}
+
+.minecraft-basket-quantity {
+    font-size: 14.4px;
+    color: rgb(204, 204, 204);
+    margin: 0;
+}
+
+/* Enhanced Order Totals */
+.minecraft-order-totals {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+}
+
+.minecraft-order-totals .cart-discount, 
+.minecraft-order-totals .fee, 
+.minecraft-order-totals .tax-rate, 
+.minecraft-order-totals .tax-total, 
+.minecraft-order-totals .order-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 0.95rem;
+}
+
+.minecraft-order-totals .order-total {
+    border-bottom: none;
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--primary-purple);
+}
+
+.minecraft-order-totals .coupon-label, 
+.minecraft-order-totals .fee-label, 
+.minecraft-order-totals .tax-label, 
+.minecraft-order-totals .total-label {
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.minecraft-order-totals .coupon-amount, 
+.minecraft-order-totals .fee-amount, 
+.minecraft-order-totals .tax-amount, 
+.minecraft-order-totals .total-amount {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.minecraft-order-totals .total-amount {
+    color: var(--primary-purple);
+    font-size: 1.25rem;
+}
+
+/* Enhanced Payment Section */
+.woocommerce-checkout-payment {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+}
+
+.woocommerce-checkout-payment .wc_payment_methods {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.5rem 0;
+}
+
+.woocommerce-checkout-payment .wc_payment_method {
+    background: var(--darker-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    transition: border-color 0.3s ease;
+}
+
+.woocommerce-checkout-payment .wc_payment_method:hover {
+    border-color: var(--primary-purple);
+}
+
+.woocommerce-checkout-payment .wc_payment_method:last-child {
+    margin-bottom: 0;
+}
+
+.woocommerce-checkout-payment .wc_payment_method label {
+    color: var(--text-primary);
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.woocommerce-checkout-payment .wc_payment_method input[type="radio"] {
+    margin: 0;
+    accent-color: var(--primary-purple);
+}
+
+.woocommerce-checkout-payment #place_order {
+    width: 100% !important;
+    margin-top: 1rem !important;
+}
+
+/* Hide coupon toggle section on checkout page */
+.woocommerce-form-coupon-toggle {
+    display: none !important;
+}
+
+/* ===== MINECRAFT PLUGIN INTEGRATION STYLES ===== */
+
+/* Universal Checkout Form Styling - Apply Minecraft Theme to All Elements */
+
+/* All Input Fields (text, email, tel, password, etc.) */
+.woocommerce-checkout input[type="text"],
+.woocommerce-checkout input[type="email"],
+.woocommerce-checkout input[type="tel"],
+.woocommerce-checkout input[type="password"],
+.woocommerce-checkout input[type="number"],
+.woocommerce-checkout input[type="search"],
+.woocommerce-checkout input[type="url"],
+.woocommerce-checkout textarea,
+.woocommerce-checkout select {
+    background: var(--input-bg, #000000) !important;
+    border: 2px solid var(--border-color, #2A2A2D) !important;
+    border-radius: 8px !important;
+    color: #c0c0c0 !important;
+    padding: 0.75rem !important;
+    font-size: 1rem !important;
+    transition: all 0.3s ease !important;
+    font-family: inherit !important;
+}
+
+/* Focus States for All Input Fields */
+.woocommerce-checkout input[type="text"]:focus,
+.woocommerce-checkout input[type="email"]:focus,
+.woocommerce-checkout input[type="tel"]:focus,
+.woocommerce-checkout input[type="password"]:focus,
+.woocommerce-checkout input[type="number"]:focus,
+.woocommerce-checkout input[type="search"]:focus,
+.woocommerce-checkout input[type="url"]:focus,
+.woocommerce-checkout textarea:focus,
+.woocommerce-checkout select:focus {
+    outline: none !important;
+    border-color: var(--primary-purple, #A259FF) !important;
+    box-shadow: 0 0 10px var(--shadow-purple, rgba(162, 89, 255, 0.25)) !important;
+    background: var(--darker-bg, #0D0D0D) !important;
+}
+
+/* Placeholder Styling */
+.woocommerce-checkout input::placeholder,
+.woocommerce-checkout textarea::placeholder {
+    color: var(--text-secondary, #CCCCCC) !important;
+    opacity: 0.7 !important;
+}
+
+/* All Form Labels */
+.woocommerce-checkout label,
+.woocommerce-checkout .form-row label {
+    color: var(--text-primary, #FFFFFF) !important;
+    font-weight: 600 !important;
+    margin-bottom: 0.5rem !important;
+    display: block !important;
+    font-size: 0.95rem !important;
+}
+
+/* Required Field Indicators */
+.woocommerce-checkout .required,
+.woocommerce-checkout .required_field::after {
+    color: var(--error-color, #ff6b6b) !important;
+    font-weight: bold !important;
+}
+
+/* Coupon Form Section Styling */
+.coupon-form-section {
+    padding-top: 1rem !important;
+    border-top: 1px solid var(--border-color) !important;
+    margin-top: 1rem !important;
+}
+
+.coupon-form-section .checkout_coupon {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+}
+
+.coupon-form-section .form-row {
+    display: flex !important;
+    gap: 0rem !important;
+    align-items: end !important;
+    margin: 0 !important;
+}
+
+.coupon-form-section .form-row-first {
+    flex: 1 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: auto !important;
+}
+
+.coupon-form-section .form-row-last {
+    flex: 1 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: auto !important;
+}
+
+.coupon-form-section input[type="text"] {
+    width: 100% !important;
+    padding: 0.75rem !important;
+    background: var(--input-bg, #000000) !important;
+    border: 2px solid var(--border-color, #2A2A2D) !important;
+    border-radius: 8px !important;
+    color: var(--text-primary, #FFFFFF) !important;
+    font-size: 0.9rem !important;
+    transition: all 0.3s ease !important;
+}
+
+.coupon-form-section input[type="text"]:focus {
+    outline: none !important;
+    border-color: var(--primary-purple, #A259FF) !important;
+    box-shadow: 0 0 10px var(--shadow-purple, rgba(162, 89, 255, 0.25)) !important;
+}
+
+.coupon-form-section button {
+    background: linear-gradient(135deg, var(--primary-purple), var(--secondary-purple)) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 0.75rem 1rem !important;
+    font-size: 0.85rem !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    white-space: nowrap !important;
+    width: 100% !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    box-shadow: 0 4px 15px rgba(162, 89, 255, 0.3) !important;
+}
+
+.coupon-form-section button:hover {
+    background: linear-gradient(135deg, var(--secondary-purple), var(--dark-purple)) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 20px rgba(162, 89, 255, 0.4) !important;
+}
+
+/* All Buttons - Minecraft Style with Purple Theme */
+.checkout-layout .button,
+.checkout-layout button,
+.checkout-layout input[type="submit"],
+.checkout-layout input[type="button"],
+.woocommerce-checkout-payment .button,
+.woocommerce-checkout-payment button,
+.woocommerce-checkout-payment input[type="submit"],
+.woocommerce-checkout-payment input[type="button"],
+.checkout-review-section .button,
+.checkout-review-section button,
+#order_review .button,
+#order_review button,
+#place_order {
+    background: linear-gradient(135deg, var(--primary-purple), var(--secondary-purple)) !important;
+    color: #ffffff !important;
+    border: 0 !important;
+    padding: 19.2px 40px !important;
+    font-weight: 700 !important;
+    border-radius: 15px !important;
+    text-decoration: none !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 12.8px !important;
+    transition: 0.3s !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    box-shadow: 0 8px 25px rgba(162, 89, 255, 0.4) !important;
+    position: relative !important;
+    overflow: hidden !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+}
+
+/* Exclude coupon buttons */
+.coupon-form-section .button,
+.coupon-form-section button {
+    background: var(--gradient-bg) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 0.75rem 1.5rem !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    white-space: nowrap !important;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+    box-shadow: none !important;
+}
+
+.coupon-form-section .button:hover,
+.coupon-form-section button:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 15px var(--shadow-purple) !important;
+}
+
+/* Button Hover States */
+.checkout-layout .button:hover,
+.checkout-layout button:hover,
+.checkout-layout input[type="submit"]:hover,
+.checkout-layout input[type="button"]:hover,
+.woocommerce-checkout-payment .button:hover,
+.woocommerce-checkout-payment button:hover,
+.woocommerce-checkout-payment input[type="submit"]:hover,
+.woocommerce-checkout-payment input[type="button"]:hover,
+.checkout-review-section .button:hover,
+.checkout-review-section button:hover,
+#order_review .button:hover,
+#order_review button:hover,
+#place_order:hover {
+    background: linear-gradient(135deg, var(--secondary-purple), var(--dark-purple)) !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 12px 35px rgba(162, 89, 255, 0.6) !important;
+    color: #ffffff !important;
+}
+
+/* Button Shimmer Effect */
+.checkout-layout .button::before,
+.checkout-layout button::before,
+.checkout-layout input[type="submit"]::before,
+.checkout-layout input[type="button"]::before,
+.woocommerce-checkout-payment .button::before,
+.woocommerce-checkout-payment button::before,
+.woocommerce-checkout-payment input[type="submit"]::before,
+.woocommerce-checkout-payment input[type="button"]::before,
+.checkout-review-section .button::before,
+.checkout-review-section button::before,
+#order_review .button::before,
+#order_review button::before,
+#place_order::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: -100% !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent) !important;
+    transition: left 0.5s !important;
+}
+
+/* Button Shimmer Effect on Hover */
+.checkout-layout .button:hover::before,
+.checkout-layout button:hover::before,
+.checkout-layout input[type="submit"]:hover::before,
+.checkout-layout input[type="button"]:hover::before,
+.woocommerce-checkout-payment .button:hover::before,
+.woocommerce-checkout-payment button:hover::before,
+.woocommerce-checkout-payment input[type="submit"]:hover::before,
+.woocommerce-checkout-payment input[type="button"]:hover::before,
+.checkout-review-section .button:hover::before,
+.checkout-review-section button:hover::before,
+#order_review .button:hover::before,
+#order_review button:hover::before,
+#place_order:hover::before {
+    left: 100% !important;
+}
+
+/* Button Active/Focus States */
+.checkout-layout .button:active,
+.checkout-layout .button:focus,
+.checkout-layout button:active,
+.checkout-layout button:focus,
+.checkout-layout input[type="submit"]:active,
+.checkout-layout input[type="submit"]:focus,
+.woocommerce-checkout-payment .button:active,
+.woocommerce-checkout-payment .button:focus,
+.woocommerce-checkout-payment button:active,
+.woocommerce-checkout-payment button:focus,
+.checkout-review-section .button:active,
+.checkout-review-section .button:focus,
+#order_review .button:active,
+#order_review .button:focus {
+    outline: none !important;
+    transform: translateY(0) !important;
+    box-shadow: 0 8px 25px rgba(162, 89, 255, 0.4) !important;
+}
+
+/* Checkboxes and Radio Buttons Container */
+.woocommerce-checkout .form-row .input-checkbox,
+.woocommerce-checkout .form-row .input-radio {
+    margin-right: 0.5rem !important;
+    transform: scale(1.2) !important;
+}
+
+/* Checkbox and Radio Labels */
+.woocommerce-checkout .form-row .checkbox label,
+.woocommerce-checkout .form-row .radio label {
+    display: inline !important;
+    margin-left: 0.5rem !important;
+    font-weight: 500 !important;
+}
+
+/* Select Dropdown Specific Styling */
+.woocommerce-checkout select {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    background-image: url("data:image/svg+xml;charset=UTF-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23A259FF'><path d='M7 10l5 5 5-5z'/></svg>") !important;
+    background-repeat: no-repeat !important;
+    background-position: right 0.75rem center !important;
+    background-size: 1rem !important;
+    padding-right: 2.5rem !important;
+}
+
+/* Form Row Spacing */
+.woocommerce-checkout .form-row {
+    margin-bottom: 1.5rem !important;
+}
+
+/* Wide Form Rows */
+.woocommerce-checkout .form-row-wide {
+    width: 100% !important;
+}
+
+/* Half Width Form Rows */
+.woocommerce-checkout .form-row-first,
+.woocommerce-checkout .form-row-last {
+    width: calc(50% - 0.5rem) !important;
+}
+
+.woocommerce-checkout .form-row-first {
+    margin-right: 1rem !important;
+}
+
+/* Error Messages */
+.woocommerce-checkout .woocommerce-error,
+.woocommerce-checkout .woocommerce-message,
+.woocommerce-checkout .woocommerce-info {
+    border-radius: 8px !important;
+    padding: 1rem !important;
+    margin: 1rem 0 !important;
+    border: none !important;
+    font-weight: 500 !important;
+}
+
+/* Select2 Dropdown Styling for Dark Theme */
+.select2-container .select2-selection--single {
+    background-color: var(--input-bg) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 4px !important;
+    height: 46px !important;
+    color: #c0c0c0 !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.select2-container .select2-selection--single .select2-selection__rendered {
+    color: #c0c0c0 !important;
+    line-height: normal !important;
+    padding-left: 16px !important;
+    padding-right: 40px !important;
+    display: flex !important;
+    align-items: center !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.select2-container .select2-selection--single .select2-selection__arrow {
+    height: 44px !important;
+    right: 12px !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.select2-container .select2-selection--single .select2-selection__arrow b {
+    border-color: var(--primary-purple) transparent transparent transparent !important;
+    border-style: solid !important;
+    border-width: 6px 6px 0 6px !important;
+    height: 0 !important;
+    width: 0 !important;
+    margin-left: -6px !important;
+    margin-top: 0 !important;
+}
+
+.select2-container--focus .select2-selection--single,
+.select2-container--open .select2-selection--single {
+    border-color: var(--primary-purple) !important;
+    box-shadow: 0 0 8px rgba(177, 156, 217, 0.3) !important;
+    outline: none !important;
+}
+
+.select2-dropdown {
+    background-color: #000000 !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 4px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+    z-index: 9999 !important;
+}
+
+.select2-results__option {
+    background-color: #000000 !important;
+    color: #e0e0e0 !important;
+    padding: 12px 16px !important;
+    border-bottom: 1px solid #3a3a3a !important;
+    transition: all 0.2s ease !important;
+}
+
+.select2-results__option--highlighted {
+    background-color: var(--primary-purple) !important;
+    color: #ffffff !important;
+}
+
+.select2-results__option[aria-selected="true"] {
+    background-color: #3a3a3a !important;
+    color: #ffffff !important;
+    font-weight: 500 !important;
+}
+
+.select2-results__option:hover {
+    background-color: rgba(177, 156, 217, 0.1) !important;
+}
+
+.select2-search--dropdown .select2-search__field {
+    background-color: var(--input-bg) !important;
+    color: var(--text-color) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 4px !important;
+    padding: 8px 12px !important;
+}
+
+.select2-results__options {
+    max-height: 200px !important;
+    overflow-y: auto !important;
+}
+
+.select2-results__options::-webkit-scrollbar {
+    width: 8px;
+}
+
+.select2-results__options::-webkit-scrollbar-track {
+    background: var(--input-bg);
+}
+
+.select2-results__options::-webkit-scrollbar-thumb {
+    background: var(--primary-purple);
+    border-radius: 4px;
+}
+
+/* Select wrapper for custom selects */
+.select-wrapper {
+    position: relative;
+    background-color: var(--input-bg);
+    border-radius: 4px;
+}
+
+.woocommerce-checkout .woocommerce-error {
+    background: var(--error-color, #ff6b6b) !important;
+    color: var(--white, #ffffff) !important;
+}
+
+.woocommerce-checkout .woocommerce-message {
+    background: var(--success-color, #238636) !important;
+    color: var(--white, #ffffff) !important;
+}
+
+.woocommerce-checkout .woocommerce-info {
+    background: var(--info-color, #3b82f6) !important;
+    color: var(--white, #ffffff) !important;
+}
+
+/* Hide default WooCommerce message icons */
+.woocommerce-checkout .woocommerce-error::before,
+.woocommerce-checkout .woocommerce-message::before,
+.woocommerce-checkout .woocommerce-info::before {
+    display: none !important;
+}
+
+/* Payment Methods Styling */
+.woocommerce-checkout .payment_methods {
+    background: var(--card-bg, #0D0D0D) !important;
+    border: 2px solid var(--border-color, #2A2A2D) !important;
+    border-radius: 12px !important;
+    padding: 1.5rem !important;
+    margin: 1rem 0 !important;
+}
+
+.woocommerce-checkout .payment_methods li {
+    background: var(--input-bg, #000000) !important;
+    border: 1px solid var(--border-color, #2A2A2D) !important;
+    border-radius: 8px !important;
+    margin-bottom: 0.5rem !important;
+    padding: 1rem !important;
+}
+
+.woocommerce-checkout .payment_methods li label {
+    color: var(--text-primary, #FFFFFF) !important;
+    font-weight: 600 !important;
+}
+
+/* Order Review Table */
+.woocommerce-checkout .shop_table {
+    background: var(--card-bg, #0D0D0D) !important;
+    border: 2px solid var(--border-color, #2A2A2D) !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+}
+
+.woocommerce-checkout .shop_table th,
+.woocommerce-checkout .shop_table td {
+    background: transparent !important;
+    color: var(--text-primary, #FFFFFF) !important;
+    border: 1px solid var(--border-color, #2A2A2D) !important;
+    padding: 1rem !important;
+}
+
+.woocommerce-checkout .shop_table th {
+    background: var(--input-bg, #000000) !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    font-size: 0.9rem !important;
+}
+
+/* Specific Minecraft Player Name Field Styling */
+#minecraft_player_name_field {
+    margin: 1rem 0;
+}
+
+#minecraft_player_name_field label {
+    color: var(--text-primary, #FFFFFF) !important;
+    font-weight: 600 !important;
+}
+
+#minecraft_player_name {
+    background: var(--input-bg, #000000) !important;
+    border: 2px solid var(--border-color, #2A2A2D) !important;
+    border-radius: 8px !important;
+    color: var(--text-primary, #FFFFFF) !important;
+    padding: 0.75rem !important;
+    font-size: 1rem !important;
+    transition: all 0.3s ease !important;
+}
+
+#minecraft_player_name:focus {
+    outline: none !important;
+    border-color: var(--primary-purple, #A259FF) !important;
+    box-shadow: 0 0 10px var(--shadow-purple, rgba(162, 89, 255, 0.25)) !important;
+}
+
+#minecraft_player_name::placeholder {
+    color: var(--text-secondary, #CCCCCC) !important;
+    opacity: 0.7;
+}
+
+/* Character Counter Styling */
+#mc-char-counter {
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    opacity: 0.8;
+}
+
+/* Player Validation Message */
+#player-validation-message {
+    border-radius: 8px !important;
+    padding: 0.75rem !important;
+    margin-top: 0.5rem !important;
+    font-weight: 500 !important;
+    border: 1px solid var(--border-color, #2A2A2D) !important;
+    transition: all 0.3s ease !important;
+    position: relative !important;
+    background: var(--card-bg, #0D0D0D) !important;
+    color: var(--text-primary, #FFFFFF) !important;
+}
+
+/* Hide the default WooCommerce icons if they cause issues */
+#player-validation-message.woocommerce-error::before,
+#player-validation-message.woocommerce-message::before,
+#player-validation-message.woocommerce-info::before {
+    display: none !important;
+}
+
+#player-validation-message.success {
+    background: var(--success-color, #238636) !important;
+    color: var(--white, #ffffff) !important;
+    border: 1px solid var(--minecraft-green, #4CAF50) !important;
+}
+
+#player-validation-message.error {
+    background: var(--error-color, #ff6b6b) !important;
+    color: var(--white, #ffffff) !important;
+    border: 1px solid var(--warning-color, #f85149) !important;
+}
+
+#player-validation-message.loading {
+    background: var(--info-color, #3b82f6) !important;
+    color: var(--white, #ffffff) !important;
+    border: 1px solid var(--accent-purple, #5A5AFF) !important;
+}
+
+/* Loading animation */
+#player-validation-message.loading::after {
+    content: '';
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border: 2px solid transparent;
+    border-top: 2px solid var(--white, #ffffff);
+    border-radius: 50%;
+    animation: mc-plugin-spin 1s linear infinite;
+    margin-left: 0.5rem;
+}
+
+@keyframes mc-plugin-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Order Information Styling */
+.minecraft-order-section {
+    background: var(--card-bg, #0D0D0D);
+    border: 2px solid var(--border-color, #2A2A2D);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin: 2rem 0;
+    box-shadow: 0 4px 15px var(--shadow-black-light, rgba(0, 0, 0, 0.5));
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Add purple accent bar */
+.minecraft-order-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--gradient-bg, linear-gradient(135deg, #A259FF 0%, #7C3AED 100%));
+    z-index: 1;
+}
+
+.minecraft-order-title {
+    color: var(--text-primary, #FFFFFF) !important;
+    font-size: 1.25rem !important;
+    font-weight: 600 !important;
+    margin: 0 0 1rem 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.minecraft-order-title::before {
+    content: '⚔';
+    color: var(--primary-purple, #A259FF);
+    font-size: 1.5rem;
+    filter: drop-shadow(0 0 5px var(--shadow-purple, rgba(162, 89, 255, 0.25)));
+}
+
+.minecraft-order-table {
+    background: transparent !important;
+    border: none !important;
+    margin: 0 !important;
+}
+
+.minecraft-order-table th.minecraft-order-label {
+    background: var(--input-bg, #000000) !important;
+    color: var(--text-primary, #FFFFFF) !important;
+    border: 1px solid var(--border-color, #2A2A2D) !important;
+    padding: 1rem !important;
+    font-weight: 600 !important;
+    border-radius: 8px 0 0 8px !important;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+.minecraft-order-table td.minecraft-order-value {
+    background: var(--darker-bg, #0D0D0D) !important;
+    color: var(--text-primary, #FFFFFF) !important;
+    border: 1px solid var(--border-color, #2A2A2D) !important;
+    border-left: none !important;
+    padding: 1rem !important;
+    border-radius: 0 8px 8px 0 !important;
+    font-family: 'Courier New', monospace;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+/* Hover effect for order section */
+.minecraft-order-section:hover {
+    border-color: var(--primary-purple, #A259FF);
+    box-shadow: 0 6px 25px var(--shadow-purple, rgba(162, 89, 255, 0.25));
+    transform: translateY(-2px);
+}
+
+/* Responsive adjustments for Minecraft plugin elements */
+@media (max-width: 768px) {
+    .minecraft-order-section {
+        padding: 1rem;
+        margin: 1rem 0;
+    }
+    
+    .minecraft-order-title {
+        font-size: 1.1rem !important;
+    }
+    
+    .minecraft-order-table th.minecraft-order-label,
+    .minecraft-order-table td.minecraft-order-value {
+        padding: 0.75rem !important;
+        font-size: 0.9rem;
+    }
+    
+    /* Responsive form adjustments */
+    .woocommerce-checkout .form-row-first,
+    .woocommerce-checkout .form-row-last {
+        width: 100% !important;
+        margin-right: 0 !important;
+    }
+    
+    .woocommerce-checkout .button,
+    .woocommerce-checkout button,
+    .woocommerce-checkout input[type="submit"] {
+        width: 100% !important;
+        padding: 1rem !important;
+    }
+}

@@ -1,0 +1,28 @@
+/*
+Theme Name: WooCommerce Minecraft Theme
+Description: Modern dark purple theme for selling Minecraft items and ranks
+Version: 2.0
+Author: Akaliix
+*/
+
+/* 
+ * Main theme stylesheet - Required by WordPress
+ * 
+ * This file is required by WordPress but actual styles are organized in modular files:
+ * - assets/css/variables.css - CSS custom properties and variables
+ * - assets/css/base.css - Reset styles and base elements
+ * - assets/css/animations.css - Keyframes and animation effects
+ * - assets/css/typography.css - Font styles and text formatting
+ * - assets/css/header-navigation.css - Header and navigation styles
+ * - assets/css/footer.css - Footer styles
+ * - assets/css/homepage.css - Front page specific styles
+ * - assets/css/layout.css - General layout and grid styles
+ * - assets/css/ui-components.css - Reusable UI components
+ * - assets/css/responsive.css - Media queries and responsive design
+ * - assets/css/woocommerce.css - WooCommerce styles
+ * - assets/css/woocommerce-grid.css - Product grid layouts
+ * - assets/css/product-cards.css - Product card styles
+ * - assets/css/product-effects.css - Product hover effects and animations
+ * 
+ * All CSS files are properly enqueued via inc/enqueue-scripts.php
+ */

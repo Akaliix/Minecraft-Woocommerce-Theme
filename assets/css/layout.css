@@ -1,0 +1,62 @@
+/**
+ * Layout Styles - Minecraft Theme
+ * Container, grid, and basic layout styles
+ */
+
+/* Container and Basic Layout */
+.container-fluid {
+    max-width: 1400px;
+}
+
+/* Enhanced Navbar Styling */
+.navbar-toggler.active {
+    transform: rotate(90deg);
+    background: var(--gradient-bg);
+}
+
+.navbar-collapse.collapsing,
+.navbar-collapse.show {
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Loading state for navigation */
+.nav-link.loading {
+    position: relative;
+    pointer-events: none;
+}
+
+.nav-link.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    width: 12px;
+    height: 12px;
+    border: 2px solid var(--primary-purple);
+    border-top: 2px solid transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    transform: translateY(-50%);
+}
+
+@keyframes spin {
+    0% { transform: translateY(-50%) rotate(0deg); }
+    100% { transform: translateY(-50%) rotate(360deg); }
+}
+
+/* Improved focus states for accessibility */
+.navbar-nav .nav-link:focus {
+    outline: 2px solid var(--accent-purple);
+    outline-offset: 2px;
+}

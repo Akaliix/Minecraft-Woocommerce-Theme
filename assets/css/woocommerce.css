@@ -1,0 +1,237 @@
+/* WooCommerce Styles */
+
+/* Shop Banner */
+.shop-banner {
+    background: var(--gradient-bg);
+    text-align: center;
+    padding: 4rem 2rem;
+    margin-bottom: 3rem;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.shop-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+    opacity: 0.3;
+}
+
+.shop-banner h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px var(--shadow-black-light);
+    position: relative;
+    z-index: 1;
+}
+
+.shop-banner p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    position: relative;
+    z-index: 1;
+}
+
+/* Product Cards */
+.woocommerce .product {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    /* padding: 1.5rem; */
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.woocommerce .product:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px var(--shadow-purple);
+    border-color: var(--primary-purple);
+}
+
+.woocommerce .product > * {
+    position: relative;
+    z-index: 1;
+}
+
+.woocommerce .product h2,
+.woocommerce .product h3 {
+    color: var(--light-purple);
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.woocommerce .price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--accent-purple);
+    margin-bottom: 1rem;
+    text-shadow: 0 2px 4px var(--shadow-black);
+}
+
+/* Enhanced Sale Badge */
+.woocommerce .onsale {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--gradient-bg);
+    color: white;
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 15px var(--shadow-purple);
+    z-index: 10;
+    animation: salePulse 2s infinite;
+    border: 2px solid var(--border-medium);
+}
+
+/* Buttons */
+.woocommerce .button, .btn-purple {
+    background: var(--gradient-bg);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    position: relative;
+    overflow: hidden;
+}
+
+.woocommerce .button:hover, .btn-purple:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px var(--shadow-purple);
+}
+
+/* Forms */
+.woocommerce form input[type="text"],
+.woocommerce form input[type="email"],
+.woocommerce form input[type="password"],
+.woocommerce form select,
+.woocommerce form textarea,
+.form-control {
+    background: var(--input-bg);
+    border: 2px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 0.75rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.woocommerce form input:focus,
+.woocommerce form select:focus,
+.woocommerce form textarea:focus,
+.form-control:focus {
+    border-color: var(--primary-purple);
+    box-shadow: 0 0 0 0.2rem var(--shadow-purple);
+    outline: none;
+}
+
+/* Tables */
+.woocommerce table {
+    background: var(--card-bg);
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.woocommerce table th,
+.woocommerce table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-primary);
+}
+
+.woocommerce table th {
+    background: var(--gradient-bg);
+    font-weight: 600;
+}
+
+/* Cart and Checkout */
+.woocommerce-cart .cart-collaterals,
+.woocommerce-checkout {
+    background: rgb(0, 0, 0);
+    border-radius: 16px;
+    margin-top: 2rem;
+    /* border: 1px solid var(--border-color); */
+}
+
+/* Minecraft-specific styling */
+.minecraft-rank {
+    background: var(--gradient-bg);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    display: inline-block;
+    margin: 0.25rem;
+    font-weight: 600;
+    text-shadow: 1px 1px 2px var(--shadow-black-light);
+    box-shadow: 0 4px 15px var(--shadow-purple);
+}
+
+.minecraft-item {
+    border: 2px solid var(--primary-purple);
+    background: var(--card-bg);
+    position: relative;
+}
+
+.minecraft-item::after {
+    content: '⚡';
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 1.2rem;
+    opacity: 0.7;
+}
+
+/* Ensure emojis in single product descriptions display at natural size */
+.woocommerce.single-product .product .woocommerce-product-details__short-description img,
+.woocommerce.single-product .product .woocommerce-tabs img,
+.woocommerce.single-product .product .tab-content img {
+    height: auto !important;
+    width: auto !important;
+    max-width: 1.2em !important;
+    max-height: 1.2em !important;
+    display: inline !important;
+    vertical-align: middle !important;
+    object-fit: initial !important;
+    border-radius: 0 !important;
+}
+
+/* Always hover effect for main product on single product page, but not in related products */
+.single-product .product:not(.related .product) {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px var(--shadow-purple);
+    border-color: var(--primary-purple);
+}
+.single-product .product:not(.related .product) img {
+    transform: scale(1.08);
+}
+
+/* Category Title Count Styling */
+.woocommerce-loop-category__title mark.count {
+    background-color: transparent;
+    color: var(--white);
+    padding: 0.2rem 0.4rem;
+}
